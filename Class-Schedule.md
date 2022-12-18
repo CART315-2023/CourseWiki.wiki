@@ -40,17 +40,17 @@
 * _Assignment introduction: Prototypes and Design Journal_
 
 ### Session 6:
-* **Prototype 1 due** (10%)
+* **Exploration Prototype 1 due** (10%)
 * In-class playtests
 * Unity Workshop
 
 ### Session 7:
-* **Prototype 2 due** (10%)
+* **Exploration Prototype 2 due** (10%)
 * In-class playtests
 * Unity Workshop
 
 ### Session 8:
-* **Prototype 3 due** (10%)
+* **Exploration Prototype 3 due** (10%)
 * In-class playtests
 * _Assignment introduction: iterative prototyping_
 * Unity Workshop
