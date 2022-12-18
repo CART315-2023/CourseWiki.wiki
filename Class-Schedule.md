@@ -82,5 +82,5 @@
 * Unity Workshop
 
 ### Session 13:
-***Iterative prototype playtest notes & reflections due** (10%)
+***Iterative prototype 4 playtest notes & reflections due** (10%)
 * **Final project presentations** (5%)
