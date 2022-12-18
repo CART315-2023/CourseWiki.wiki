@@ -26,54 +26,65 @@
   * Physics, vector math
 
 ### Session 4:
-* Topic: Playtesting
+
 * _Unity basics 3:_ (5%)
   * Probuilder & modeling
   * Shaders & lighting
   * Ray casting
-  * Terrain, animations, audio (if time allows)
-* _Assignment introduction: Prototypes and Design Journal_
 
 ### Session 5:
-* **Prototype 1 due** (10%)
-* Unity Workshop
+* Topic: Playtesting
+* _Unity basics 4:_ (5%)
+  * Terrain
+  * Animations
+  * Audio
+* _Assignment introduction: Prototypes and Design Journal_
 
 ### Session 6:
-* **Prototype 1 playtest due** (7%)
+* **Prototype 1 due**
 * In-class playtests
+* Unity Workshop
 
 ### Session 7:
 * **Prototype 1 playtest notes & reflections due**
-* **Prototype 2 due** (10%)
+* **Prototype 2 due**
+* In-class playtests
 * Unity Workshop
 
 ### Session 8:
-* **Prototype 2 playtest due** (7%)
-* In-class playtests
-
-### Reading Week
-* No class
-
-### Session 9:
 * **Prototype 2 playtest notes & reflections due**
-* **Prototype 3 due** (10%)
-* Unity Workshop
-
-### Session 10:
-* **Prototype 3 playtest due** (7%)
+* **Prototype 3 due**
 * In-class playtests
 * _Assignment introduction: iterative prototyping_
 
-### Session 11:
+### Session 9:
 * **Prototype 3 playtest notes & reflections due**
-* **Iterative prototype due** (10%)
+* **Iterative Prototype 1 due**
+* In-class playtests
+* Unity Workshop
+
+### Session 10:
+* **Iterative Prototype 1 playtest notes & reflections due**
+* **Iterative Prototype 2 due**
+* In-class playtests
+* Unity Workshop
+
+### Session 11:
+* **Iterative Prototype 2 playtest notes & reflections due**
+* **Iterative Prototype 3 due**
+* In-class playtests
 * Unity Workshop
 
 ### Session 12:
+* **Iterative Prototype 3 playtest notes & reflections due**
+* **Final Project presentations**
+* In-class project presentations
+
+### Session 13:
 * **Iterative prototype playtest due** (7%)
 * In-class playtests
 * _Assignment introduction: Project finalization_
 
-### Session 13:
+
 * **Iterative prototype playtest notes & reflections due**
 * **Final project presentations** (12%)
