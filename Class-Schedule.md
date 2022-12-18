@@ -26,7 +26,6 @@
   * Physics, vector math
 
 ### Session 4:
-
 * _Unity basics 3:_ (5%)
   * Probuilder & modeling
   * Shaders & lighting
@@ -46,45 +45,42 @@
 * Unity Workshop
 
 ### Session 7:
-* **Prototype 1 playtest notes & reflections due**
+* **Prototype 1 playtest notes & reflections due** (10%)
 * **Prototype 2 due**
 * In-class playtests
 * Unity Workshop
 
 ### Session 8:
-* **Prototype 2 playtest notes & reflections due**
+* **Prototype 2 playtest notes & reflections due** (10%)
 * **Prototype 3 due**
 * In-class playtests
 * _Assignment introduction: iterative prototyping_
+* Unity Workshop
 
 ### Session 9:
-* **Prototype 3 playtest notes & reflections due**
+* **Prototype 3 playtest notes & reflections due** (10%)
 * **Iterative Prototype 1 due**
 * In-class playtests
 * Unity Workshop
 
 ### Session 10:
-* **Iterative Prototype 1 playtest notes & reflections due**
+* **Iterative Prototype 1 playtest notes & reflections due** (10%)
 * **Iterative Prototype 2 due**
 * In-class playtests
 * Unity Workshop
 
 ### Session 11:
-* **Iterative Prototype 2 playtest notes & reflections due**
+* **Iterative Prototype 2 playtest notes & reflections due** (10%)
 * **Iterative Prototype 3 due**
 * In-class playtests
 * Unity Workshop
 
 ### Session 12:
-* **Iterative Prototype 3 playtest notes & reflections due**
-* **Final Project presentations**
-* In-class project presentations
+* **Iterative Prototype 3 playtest notes & reflections due** (10%)
+* **Iterative Prototype 4 due**
+* In-class playtests
+* Unity Workshop
 
 ### Session 13:
-* **Iterative prototype playtest due** (7%)
-* In-class playtests
-* _Assignment introduction: Project finalization_
-
-
-* **Iterative prototype playtest notes & reflections due**
-* **Final project presentations** (12%)
+***Iterative prototype playtest notes & reflections due** (10%)
+* **Final project presentations** (5%)
