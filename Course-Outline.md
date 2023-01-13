@@ -1,4 +1,6 @@
-Time: Friday 8:30am – 12:30pm  
+Time: Friday 8:30am – 12:30pm
+
+Classroom: EV 5.635
 
 Instructor: Joachim Despland-Lichtert  
 
