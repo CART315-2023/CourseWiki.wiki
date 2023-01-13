@@ -21,9 +21,9 @@ By the end of this course, you should be able to:
 
 ### Evaluation Summary
 * 1 limited scope introduction project (5%, pass/fail)
-* 4 in-class exercises (25%)
-* 3 Exploration prototypes (30%)
-* 4 Iterative Prototypes (40%)
+* 4 in-class exercises (20%)
+* 4 Exploration prototypes (40%)
+* 3 Iterative Prototypes (30%)
 * Final presentation (5%)
 
 More information on the [[Assignments]] page.
