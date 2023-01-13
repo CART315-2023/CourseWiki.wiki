@@ -79,7 +79,7 @@
 ### Session 12: April 14
 * **Iterative Prototype 3 due** (10%)
 * In-class playtests
-* Unity Workshop
+* Unity: Building and publishing a release version.
 
 ### Session 13
 * **Final project presentations** (5%)
