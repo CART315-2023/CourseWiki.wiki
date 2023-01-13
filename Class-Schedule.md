@@ -55,21 +55,21 @@
 ### Session 8: March 10
 * **Exploration Prototype 3 due** (10%)
 * In-class playtests
-* _Assignment introduction: iterative prototyping_
 * Unity Workshop
 
 ### Session 9: March 17
+* **Exploration Prototype 4 due** (10%)
+* In-class playtests
+* _Assignment introduction: iterative prototyping_
+* Unity Workshop
+
+### Session 10: March 24
 * **Iterative Prototype 1 due** (10%)
 * In-class playtests
 * Unity Workshop
 
-### Session 10: March 24
-* **Iterative Prototype 2 due** (10%)
-* In-class playtests
-* Unity Workshop
-
 ### Session 11: March 31
-* **Iterative Prototype 3 due** (10%)
+* **Iterative Prototype 2 due** (10%)
 * In-class playtests
 * Unity Workshop
 
@@ -77,7 +77,7 @@
 * No class
 
 ### Session 12: April 14
-* **Iterative Prototype 4 due** (10%)
+* **Iterative Prototype 3 due** (10%)
 * In-class playtests
 * Unity Workshop
 
