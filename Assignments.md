@@ -63,5 +63,7 @@ Grading criteria:
 * Developer:
   * Do not tell the player what to do! (Important! Even if the player asks!)
   * Do not explain yourself or react defensively
+  * The playtester is always right about their experience: if something is wrong, it's your fault!
+    * Your job is to come up with a solution.
 * Playtester:
   * Try to say what's going through your head and share your train of thought as you play.
