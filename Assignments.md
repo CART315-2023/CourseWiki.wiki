@@ -8,11 +8,13 @@ Each exercise will be done in class, following the teacher's instructions, and u
 Students will upload their prototype to github before the day it is due.
 
 For each prototype, on the day that the prototype is due the design journal must include:
-* Design hypothesis (the question that the prototype is built to answer for yourself) (Edit: a yes/no question that is not "can i do this" or "is it possible to do this". In other words: the question that will be answered by the playtest)
+* Design hypothesis (the question that the prototype is built to answer for yourself) 
+** A question **that will be answered by the playtest** and that you do not know the answer to in advance! The prototype should be built for this purpose.
 
 For the week after the playtest, the design journal must also include:
-* Notes from previous week's playtest 
+* Notes from previous week's playtest
 * Reflection on result of playtest
+** What did you learn? If you were to continue working on the prototype, what changes would you make?
 
 Grading criteria: 
 * Relevance of the design hypothesis
