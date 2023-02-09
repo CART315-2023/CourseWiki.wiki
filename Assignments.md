@@ -18,12 +18,12 @@ For the week after the playtest, the design journal must also include:
 
 Grading criteria: 
 * Relevance of the design hypothesis
-* Is the prototype built to find an answer to the design hypothesis?
+* Is the prototype built to find an answer to the design hypothesis through playtesting?
 * Are the different prototypes exploring distinct design hypotheses?
 * How much was learned from the playtesting?
 
 ### Playtesting
-During playtest weeks throughout the semester, each student will be assigned prototypes from other students to playtest.
+During in-class weekly playtests throughout the semester, each student will be assigned prototypes from other students to playtest.
 
 ### 30% - 3 Iterative prototypes + design journal entries
 Students will choose their single most succesful exploration prototype out of the 4, to build upon it and create a finished game through iterative prototyping. 
