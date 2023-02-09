@@ -9,7 +9,6 @@ Students will upload their prototype to github before the day it is due.
 
 For each prototype, on the day that the prototype is due the design journal must include:
 * Design hypothesis (the question that the prototype is built to answer for yourself) (Edit: a yes/no question that is not "can i do this" or "is it possible to do this". In other words: the question that will be answered by the playtest)
-* List of questions for playtesters
 
 For the week after the playtest, the design journal must also include:
 * Notes from previous week's playtest 
@@ -31,7 +30,6 @@ Students will upload their prototype to github before the day it is due.
 For each prototype, on the day that the prototype is due the design journal must include:
 * Thought process for how previous playtest results inform the additions and changes made to the project
 * Design hypothesis (the question that the prototype is built to answer for yourself)
-* List of questions for playtesters
 
 For the week after the playtest, the design journal must also include:
 * Notes from previous week's playtest
