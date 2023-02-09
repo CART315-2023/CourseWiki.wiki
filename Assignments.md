@@ -60,10 +60,10 @@ Grading criteria:
 * Your design journal should be on your personal Github (as a wiki)
 
 ### How to do a live playtest:
+* Playtester:
+  * Try to say what's going through your head and share your train of thought as you play.
 * Developer:
   * Do not tell the player what to do! (Important! Even if the player asks!)
   * Do not explain yourself or react defensively
   * The playtester is always right about their experience: if something is wrong, it's your fault!
     * Your job is to come up with a solution.
-* Playtester:
-  * Try to say what's going through your head and share your train of thought as you play.
