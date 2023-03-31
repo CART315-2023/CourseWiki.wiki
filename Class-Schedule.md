@@ -81,5 +81,5 @@
 * In-class playtests
 * Unity: Building and publishing a release version.
 
-### Session 13
+### Session 13: April 18
 * **Final project presentations** (5%)
